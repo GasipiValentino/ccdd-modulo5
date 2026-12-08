@@ -1,0 +1,10 @@
+# Entorno virtual (se recrea con: python -m venv .venv + pip install -r requirements.txt)
+.venv/
+
+# Archivos temporales de Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos temporales de Office
+~$*
